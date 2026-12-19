@@ -5,7 +5,7 @@
 %global             debug_package %{nil}
 
 Name:               floorp
-Version:            12.21.6
+Version:            12.21.6-daylight.1
 Release:            1%{?dist}
 Summary:            Floorp Web browser
 
